@@ -2,6 +2,8 @@
 
 Submission for the Partcl / HRT Macro Placement Challenge 2026.
 
+This is a satisficing solution — it satisfies the constraints, and that satisfies us.
+
 ## Approach
 
 Shelf-packing (greedy row) placer. Movable hard macros are sorted by descending height and placed left-to-right in horizontal rows. When a macro does not fit in the current row, the next row is started. A 0.001 um gap is inserted between adjacent macros to avoid floating-point edge overlaps.
